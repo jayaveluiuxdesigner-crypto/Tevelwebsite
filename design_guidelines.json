@@ -1,0 +1,123 @@
+{
+  "theme": "DARK",
+  "archetype": "Electric & Neon - Enterprise variant (Modified for Trust & Security)",
+  "color_system": {
+    "css_variables": {
+      "--background": "211 76% 10%", 
+      "--foreground": "0 0% 100%",
+      "--card": "215 28% 11%",
+      "--card-foreground": "0 0% 100%",
+      "--popover": "215 28% 11%",
+      "--popover-foreground": "0 0% 100%",
+      "--primary": "205 85% 40%", 
+      "--primary-foreground": "0 0% 100%",
+      "--secondary": "190 100% 50%", 
+      "--secondary-foreground": "211 76% 10%",
+      "--muted": "215 28% 17%",
+      "--muted-foreground": "215 20% 65%",
+      "--accent": "205 85% 40%",
+      "--accent-foreground": "0 0% 100%",
+      "--destructive": "0 84% 60%",
+      "--destructive-foreground": "0 0% 100%",
+      "--border": "215 28% 25%",
+      "--input": "215 28% 25%",
+      "--ring": "190 100% 50%",
+      "--radius": "0.5rem"
+    },
+    "palette_map": {
+      "Deep Navy": "#061A2E",
+      "Charcoal": "#111827",
+      "Electric Blue": "#0F75BC",
+      "Cyan": "#00D4FF",
+      "Text Primary": "#FFFFFF",
+      "Text Secondary": "#D1D5DB"
+    },
+    "notes": "Strictly no purple gradients. Gradients should only use Electric Blue to Cyan or Deep Navy to Transparent. Ensure APCA contrast ratio is met. Text on glass/cards must be pure white or light gray. Use Cyan sparingly for active states and critical highlights. Electric Blue is the primary action color."
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Space Grotesk', sans-serif",
+      "body": "'Inter', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter font-bold",
+      "h2": "text-4xl sm:text-5xl tracking-tight font-bold",
+      "h3": "text-2xl sm:text-3xl tracking-tight font-semibold",
+      "h4": "text-xl font-semibold",
+      "body": "text-base leading-relaxed text-gray-300",
+      "small": "text-sm text-gray-400",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-cyan-400"
+    },
+    "rules": "Space Grotesk for all headings to provide a technical, architectural feel. Inter for body to ensure maximum readability. Use JetBrains Mono for technical metrics, IP addresses, or code snippets. Never use Space Grotesk for body copy."
+  },
+  "layout_strategy": {
+    "spacing": "Generous spacing. p-8, p-12, p-16 for internal sections. Container margins should be py-24 for main sections.",
+    "grid_modes": {
+      "marketing": "Asymmetric Bento Grid (grid-cols-1 md:grid-cols-12 gap-8) for services and features.",
+      "dashboard": "Dense Control Room Grid (grid-cols-1 md:grid-cols-4 gap-6) for the Admin CMS."
+    }
+  },
+  "components": {
+    "glassmorphism_cards": {
+      "background": "bg-[#111827]/60 backdrop-blur-xl backdrop-saturate-150",
+      "border": "border border-white/10",
+      "shadow": "shadow-[0_8px_32px_rgba(0,212,255,0.05)]",
+      "hover": "hover:border-[#0F75BC]/50 hover:shadow-[0_8px_32px_rgba(15,117,188,0.15)] transition-all duration-300 -translate-y-1"
+    },
+    "mega_menu": {
+      "background": "bg-[#061A2E]/95 backdrop-blur-2xl",
+      "border": "border-b border-white/10",
+      "interaction": "Smooth fade-in and slide-down using framer-motion. Columns separated by delicate 1px border-white/10.",
+      "links": "hover:text-[#00D4FF] hover:bg-white/5 rounded-md px-3 py-2 transition-colors"
+    },
+    "hero_treatment": {
+      "visuals": "Dark immersive background (server/code aesthetic). Deep Navy base. Radial gradient overlay (from black/50 at edges to transparent center).",
+      "text_alignment": "Left-aligned for enterprise authority, or centered for maximum impact if balanced with a robust trust strip below.",
+      "trust_strip": "Grayscale or low-opacity logos immediately below hero. Must include 'ISO 27001 Certified' and 'CERT-In Empanelled'."
+    },
+    "process_pipelines": {
+      "style": "Technical flowcharts using SVG paths or dashed borders connecting numbered nodes. Nodes are dark circles with Cyan borders and Electric Blue glow.",
+      "hover": "On hover, the connecting path illuminates with a Cyan tracing beam effect."
+    },
+    "admin_dashboard": {
+      "style": "Cardless or flat border approach. Sidebar navigation. High-density data tables using Inter font.",
+      "colors": "Strictly solid Deep Navy and Charcoal backgrounds. Avoid glassmorphism in the admin area to prevent visual fatigue and ensure data clarity."
+    },
+    "buttons": {
+      "primary": "bg-[#0F75BC] hover:bg-[#00D4FF] text-white font-semibold hover:text-[#061A2E] transition-all shadow-[0_0_15px_rgba(15,117,188,0.4)] hover:shadow-[0_0_25px_rgba(0,212,255,0.6)]",
+      "secondary": "bg-transparent border border-white/20 hover:border-[#00D4FF] text-white hover:text-[#00D4FF] transition-all",
+      "ghost": "hover:bg-white/10 text-gray-300 hover:text-white"
+    }
+  },
+  "media_urls": {
+    "logos": {
+      "primary_white": "https://customer-assets.emergentagent.com/job_threat-shield-98/artifacts/z6la25z6_Tevel-CCWhitewithTrademark.png",
+      "primary_blue": "https://customer-assets.emergentagent.com/job_threat-shield-98/artifacts/kkn5scim_Tevel-CC-with-TradeMark.png"
+    },
+    "hero_backgrounds": [
+      "https://images.pexels.com/photos/37730211/pexels-photo-37730211.jpeg",
+      "https://images.pexels.com/photos/6963944/pexels-photo-6963944.jpeg"
+    ],
+    "cyber_professionals": [
+      "https://images.pexels.com/photos/1181320/pexels-photo-1181320.jpeg",
+      "https://images.pexels.com/photos/5483147/pexels-photo-5483147.jpeg"
+    ],
+    "abstract_tech": [
+      "https://images.pexels.com/photos/17194838/pexels-photo-17194838.jpeg"
+    ],
+    "threat_illustration": [
+      "https://images.pexels.com/photos/2036656/pexels-photo-2036656.jpeg"
+    ]
+  },
+  "instructions_to_main_agent": {
+    "global": "Build a hybrid fullstack B2B enterprise cybersecurity website for Tevel Cyber Corps. Implement dark mode exclusively using the provided palette. Do not use standard Shadcn light mode default colors.",
+    "tech_stack": "React, Tailwind CSS, Framer Motion, Shadcn UI, Lucide React (or Phosphor Icons).",
+    "animations": "Use Framer Motion for scroll-triggered reveal animations. Keep them smooth and professional (ease-out, 0.4s duration). Avoid excessive bouncing.",
+    "testing": "All interactive and key informational elements MUST include a `data-testid` attribute in kebab-case. Example: `data-testid=\"primary-nav-products\"`.",
+    "content": "Integrate all the required pages exactly as outlined: Home, Our Products, Managed Security, Specialised Services, Certifications, GRC, Assessment Solutions, Industries, Success Story, Research, Careers, Blog, Contact Us.",
+    "assets": "Use ONLY the media URLs provided in this JSON. The primary_white logo should be used in the header for dark backgrounds.",
+    "forms": "Implement the 'Get Your Security Assessment' and Career application forms with proper validation and Shadcn Form components.",
+    "admin": "Create a distinct '/admin' route layout with a sidebar for managing leads, careers, newsletter, blog, and research. Use standard dense tables (Shadcn Table) and avoid glassmorphism here."
+  }
+}
